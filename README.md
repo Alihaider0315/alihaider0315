@@ -4,7 +4,8 @@ I'm Muhammad Ali Haider Khan, a Senior Full Stack Developer and WordPress expert
 
 ## Open Source Contributions
 
-- **WooCommerce** — pull request approved by a WooCommerce maintainer: [Swap woocommerce-no-js body class on wp_body_open to prevent classic checkout layout shift](https://github.com/woocommerce/woocommerce/pull/72228)
+- **WooCommerce** — merged into WooCommerce core (11.5.0): [Swap woocommerce-no-js body class on wp_body_open to prevent classic checkout layout shift](https://github.com/woocommerce/woocommerce/pull/72228)
+- **WooCommerce** — [Keep express payment buttons mounted during recalculation so first click after address edit is not lost](https://github.com/woocommerce/woocommerce/pull/72309)
 - **WooCommerce PayPal Payments** — [Do not render PayPal buttons for non-purchasable products](https://github.com/woocommerce/woocommerce-paypal-payments/pull/4946)
 
 ## What I do
