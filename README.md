@@ -23,11 +23,11 @@ I'm Muhammad Ali Haider Khan, a Senior Full Stack Developer and WordPress expert
 ## Shopify apps — free & open source
 
 I build free Shopify apps on Shopify's official Remix stack: Pre-Order Manager, WhatsApp Order Updates & Chat, AI Product Content Fixer, Appointment Booking Manager, Dynamic Collection Filters, Recently Viewed Products, and Low Stock Counter.
-See them all: https://alihaiderdev.netlify.app/shopify-apps/
+See them all: https://hirealihaider.com/shopify-apps/
 
 ## More
 
-- Portfolio: https://alihaiderdev.netlify.app/
+- Portfolio: https://hirealihaider.com/
 - Agency: https://digitrix.net
 - Free tools: https://toolsvato.com
 - LinkedIn: https://www.linkedin.com/in/alihaider0315
