@@ -9,7 +9,7 @@ I'm Muhammad Ali Haider Khan, a Senior Full Stack Developer and WordPress expert
 - **WooCommerce PayPal Payments** — merged: [Do not render PayPal buttons for non-purchasable products](https://github.com/woocommerce/woocommerce-paypal-payments/pull/4946)
 - **WooCommerce PayPal Payments** — open / under review: [Exclude non-purchasable products from single-product PayPal messaging](https://github.com/woocommerce/woocommerce-paypal-payments/pull/4965)
 - **Elementor** — open / under review: [Fix: Preserve empty strings in dynamic tag values](https://github.com/elementor/elementor/pull/38837)
-- **WPForms Lite** — open / under review: [Fix: Show conditional logic field values for deleted fields](https://github.com/awesomemotive/wpforms-lite/pull/1486)
+- **Mailchimp WooCommerce** — open / under review: [Preserve existing UTM order attribution instead of overwriting it with Mailchimp values](https://github.com/mailchimp/mc-woocommerce/pull/1486)
 - **Laravel OpenRouter** — open / under review: [Fix keep-alive comments, [DONE] terminator and mid-stream errors in streaming responses](https://github.com/moe-mizrak/laravel-openrouter/pull/104)
 - **WooCommerce** — open / under review: [Recheck consent before saving order attribution](https://github.com/woocommerce/woocommerce/pull/72579)
 
